@@ -1,0 +1,14 @@
+{
+  "name": "angularjs-json-server-crud",
+  "private": true,
+  "version": "1.0.0",
+  "description": "JSON Server backend for the Example-AngularJS-CRUD project",
+  "scripts": {
+    "json-server": "json-server --watch db.json --port 3001 --routes routes.json",
+    "start": "npm run json-server"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
+
